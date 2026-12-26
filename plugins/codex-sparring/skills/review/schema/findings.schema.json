@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["verdict", "summary", "findings", "rebuttal_responses"],
+  "properties": {
+    "verdict": { "type": "string", "enum": ["approve", "changes_requested"] },
+    "summary": { "type": "string" },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "severity", "status", "title", "location", "problem", "suggestion"],
+        "properties": {
+          "id": { "type": "string" },
+          "severity": { "type": "string", "enum": ["blocker", "major", "minor", "nit"] },
+          "status": { "type": "string", "enum": ["new", "still_open", "reopened"] },
+          "title": { "type": "string" },
+          "location": { "type": "string" },
+          "problem": { "type": "string" },
+          "suggestion": { "type": "string" }
+        }
+      }
+    },
+    "rebuttal_responses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["finding_id", "response", "reason"],
+        "properties": {
+          "finding_id": { "type": "string" },
+          "response": { "type": "string", "enum": ["accept_rejection", "maintain"] },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

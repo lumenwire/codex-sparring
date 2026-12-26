@@ -1,0 +1,14 @@
+{
+  "name": "codex-sparring",
+  "owner": {
+    "name": "lumenwire"
+  },
+  "description": "codex-sparring: Codex as a read-only reviewer you can argue with.",
+  "plugins": [
+    {
+      "name": "codex-sparring",
+      "source": "./plugins/codex-sparring",
+      "description": "Codex as a read-only reviewer you can argue with: plan and code review, structured findings, a reply protocol for rejections."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "codex-sparring",
+  "version": "0.1.0",
+  "description": "Codex as a read-only reviewer you can argue with: plan and code review, structured findings, a reply protocol for rejections, and support for Windows, Linux and macOS.",
+  "author": {
+    "name": "lumenwire",
+    "url": "https://github.com/lumenwire"
+  },
+  "repository": "https://github.com/lumenwire/codex-sparring",
+  "license": "MIT"
+}
