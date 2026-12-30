@@ -6,6 +6,9 @@ Install in Claude Code:
 
 ```
 /plugin marketplace add lumenwire/codex-sparring
+```
+
+```
 /plugin install codex-sparring@codex-sparring
 ```
 

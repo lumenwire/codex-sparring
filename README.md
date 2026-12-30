@@ -22,10 +22,13 @@ codex-sparring is a [Claude Code](https://code.claude.com) plugin. Claude asks t
 
 ## Install
 
-In Claude Code:
+In Claude Code, run these one at a time:
 
 ```
 /plugin marketplace add lumenwire/codex-sparring
+```
+
+```
 /plugin install codex-sparring@codex-sparring
 ```
 
